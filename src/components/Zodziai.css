@@ -1,0 +1,16 @@
+.zodziai-wrapper {
+  padding: 2rem;
+  text-align: center;
+}
+
+.zodis-box {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+}
+
+.zodis-box p {
+  margin: 0.5rem 0;
+}
